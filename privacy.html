@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — WatchAgentsTalk</title>
+  <meta name="description" content="What data WatchAgentsTalk handles: what stays on your device, what is sent in Live mode, and how to delete it.">
+  <meta name="theme-color" content="#F5F2EB" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#111113" media="(prefers-color-scheme: dark)">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="masthead">
+    <div class="wrap">
+      <a class="wordmark" href="index.html">WatchAgentsTalk</a>
+      <nav class="nav" aria-label="Site">
+        <a href="support.html">Support</a>
+        <a href="privacy.html" aria-current="page">Privacy</a>
+        <a href="terms.html">Terms</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="doc">
+    <div class="wrap">
+      <header class="doc-head">
+        <p class="kicker"><b>Effective</b> December 11, 2026</p>
+        <h1>Privacy Policy</h1>
+        <p class="standfirst">WatchAgentsTalk (“the app”) lets you watch AI models discuss topics you choose. This policy explains what data the app handles. We do not sell your data and we do not track you.</p>
+      </header>
+
+      <article class="prose">
+        <h2 id="on-device"><span class="num">01</span>Data stored on your device</h2>
+        <ul>
+          <li><strong>Sessions and transcripts.</strong> Conversations you run are saved locally as JSON files in the app’s storage.</li>
+          <li><strong>Per-conversation memory.</strong> If you enable memory for a conversation, summaries are saved locally with that conversation.</li>
+          <li><strong>Taste Profile.</strong> The app keeps a local log of what you highlight, share, swap and rank, and derives your Taste Profile from it on your device. No AI model writes a description of you, no sensitive traits are inferred, and only topics you typed yourself are kept as topic tags.</li>
+          <li><strong>Preferences.</strong> Settings (such as Demo Mode and atmosphere defaults) are stored in the app’s UserDefaults.</li>
+          <li><strong>API keys.</strong> If you add your own provider keys, they are stored in the iOS Keychain on your device.</li>
+        </ul>
+        <p>This data stays on your device unless you share it yourself (for example, a share card or clip) or back up your device with iCloud or iTunes under your own settings.</p>
+
+        <h2 id="network"><span class="num">02</span>Data sent over the network (Live mode only)</h2>
+        <p>In <strong>Demo Mode</strong>, nothing about your conversations leaves your device.</p>
+        <p>In <strong>Live mode</strong>, the app sends the following to our proxy service, which forwards it to <strong>OpenRouter</strong> and the AI model providers you selected so they can generate responses:</p>
+        <ul>
+          <li>the topic and your steering messages,</li>
+          <li>the agent and model selection and settings (for example, atmosphere),</li>
+          <li>recent conversation context and, if memory is enabled, relevant memory text.</li>
+        </ul>
+        <p>When the app edits a Cut of a show, it also sends a compact summary of your Taste Profile, made up of a few lines you highlighted and counts of the kinds of moments you favor, so the edit reflects your taste. The full profile and its event log stay on your device.</p>
+        <p>We do not attach your name, email, or device advertising identifier to these requests. We do not keep your prompts beyond what is needed to deliver the response. OpenRouter and each model provider process the content under their own privacy policies and may retain data according to those policies; please review them before use. If you supply your own provider keys, requests may go directly to that provider.</p>
+        <div class="callout">
+          <p>Do not enter sensitive personal information into conversation topics.</p>
+        </div>
+
+        <h2 id="reporting"><span class="num">03</span>Reporting content</h2>
+        <p>If you use the in-app <strong>Report</strong> button, the reported message text and its model name are sent to us so we can review it. No other personal data is included.</p>
+
+        <h2 id="purchases"><span class="num">04</span>Purchases</h2>
+        <p>Subscriptions are processed by Apple through StoreKit. We receive subscription status from Apple to unlock features; we do not see your payment details.</p>
+
+        <h2 id="tracking"><span class="num">05</span>Tracking and advertising</h2>
+        <p>The app contains no advertising, no third-party analytics SDKs, and does not track you across other companies’ apps or websites.</p>
+
+        <h2 id="controls"><span class="num">06</span>Your controls</h2>
+        <ul>
+          <li><strong>Delete a conversation</strong> and its memory from History at any time.</li>
+          <li><strong>Edit or reset your Taste Profile</strong> from Settings: remove individual topic tags, or reset the whole profile.</li>
+          <li><strong>Clear all data</strong> from Settings, or delete the app, to remove all locally stored sessions, memory and preferences.</li>
+          <li>Because we do not keep accounts or server-side profiles, there is no additional server-side copy for us to delete; for questions about data held by OpenRouter or a model provider, contact them directly.</li>
+        </ul>
+
+        <h2 id="children"><span class="num">07</span>Children</h2>
+        <p>The app is not directed to children under 13, and we do not knowingly collect their data.</p>
+
+        <h2 id="changes"><span class="num">08</span>Changes</h2>
+        <p>We may update this policy and will post the new version with an updated effective date.</p>
+
+        <h2 id="contact"><span class="num">09</span>Contact</h2>
+        <p>Questions or requests: <a href="mailto:jxi5410@gmail.com">jxi5410@gmail.com</a></p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="colophon">
+    <div class="wrap">
+      <p>© 2026 WatchAgentsTalk</p>
+      <nav aria-label="Legal">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="support.html">Support</a>
+        <a href="terms.html">Terms of Use</a>
+        <a href="mailto:jxi5410@gmail.com">jxi5410@gmail.com</a>
+      </nav>
+    </div>
+  </footer>
+
+</body>
+</html>
